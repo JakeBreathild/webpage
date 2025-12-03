@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeria</title>
+    <link rel="icon" href="img/Logo.png" type="image/png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 300%;
+            height: 300%;
+            background-color: #352942; /* color de fondo */
+            z-index: -2;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 300%;
+            height: 300%;
+            background-image: url('img/WebsiteDoggy.svg');
+            background-size: 100px 100px;
+            background-repeat: repeat;
+            transform: rotate(50deg);
+            z-index: -1;
+            filter: invert(100%);
+            opacity: 0.30; /* Ajusta la opacidad de la imagen aquí */
+        }
+
+        header {
+            background-color: #7700ff;
+            color: white;
+            padding: 2px 0;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #3a3440;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            flex: 1;
+            overflow-y: auto;
+            max-height: 84vh;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Galeria</h1>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="bibliografia.html">Bibliografia</a>
+</nav>
+
+<main>
+    <h2 style="color: white;"> Personal Computer Patent: <b><a href="https://patents.google.com/patent/USD268584S/en" style="color: #b183ff; text-decoration: underline;" target="_blank">USD268584S</a></b></h2>
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <a href="https://es.wikipedia.org/wiki/Apple_I" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Apple_I_Computer.jpg/250px-Apple_I_Computer.jpg"
+             alt="Apple I"
+             style="max-width: 100%; height: auto; margin-bottom: 10px;"></a>
+        <p style="color: white;">El Apple I fue el primer producto de Apple Inc., lanzado en 1976. Este equipo histórico
+            marcó el comienzo de la revolución tecnológica personal.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Apple1-Mainboard.jpg/250px-Apple1-Mainboard.jpg"
+             alt="Apple I Main Board"
+             style="max-width: 100%; height: auto; margin-bottom: 10px;">
+        <p style="color: white;">MainBoard de la Apple I</p>
+    </div>
+
+    <h2 style="color: white;">Programming Language Patent: <b><a href="https://patents.google.com/patent/US9329844B2/en" style="color: #b183ff; text-decoration: underline;" target="_blank">US9329844B2</a></b></h2>
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <a href="https://es.wikipedia.org/wiki/C_(lenguaje_de_programaci%C3%B3n)" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_C_Programming_Language_logo.svg/128px-The_C_Programming_Language_logo.svg.png"
+                                                                                                       alt="C Logo"
+                                                                                                       style="max-width: 100%; height: auto; margin-bottom: 10px;"></a>
+        <p style="color: white;">C es un lenguaje de programación de bajo nivel desarrollado entre 1969 y 1972 por Dennis Ritchie
+            en los Laboratorios Bell. Es conocido por su eficiencia y control sobre el hardware, y ha influido en muchos
+            lenguajes posteriores.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/C%C3%B3digo_en_lenguaje_C.png/256px-C%C3%B3digo_en_lenguaje_C.png"
+             alt="Tiny C Code example"
+             style="max-width: 100%; height: auto; margin-bottom: 10px;">
+        <p style="color: white;">Pequeño codigo Ejemplo en el cual se suma un total por el numero ingresado por el usuario si el usuario ingresa un numero mayor o igual a 0, al final imprime el resultado de la suma y cierra el proceso.</p>
+    </div>
+
+    <h2 style="color: white;">Light Bulb Patent: <b><a href="https://patents.google.com/patent/US223898A/en" style="color: #b183ff; text-decoration: underline;" target="_blank">US223898A</a></b></h2>
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <a href="https://es.wikipedia.org/wiki/L%C3%A1mpara_incandescente" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gluehlampe_01_KMJ.jpg/150px-Gluehlampe_01_KMJ.jpg"
+                                                                                                       alt="Incandecent Lamp"
+                                                                                                       style="max-width: 100%; height: auto; margin-bottom: 10px;"></a>
+        <p style="color: white;">Bombillo Incandecente antes llamados Lamparas Incandecentes</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Carbonfilament.jpg/220px-Carbonfilament.jpg"
+             alt="Half Burnt Bulb"
+             style="max-width: 100%; height: auto; margin-bottom: 10px;">
+        <p style="color: white;">Bombillo incandecente manchado por la evaporacion del Filamento de carbono tras su uso seguido o forzado.</p>
+    </div>
+
+    <h2 style="color: white;">Smarter EveryDay: <b><a href="https://www.youtube.com/@smartereveryday/featured" style="color: #b183ff; text-decoration: underline;" target="_blank">Canal</a></b></h2>
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <a href="https://youtu.be/Lh0x54GC1sw?si=iYuuseGLeTYANqvf" target="_blank"><img src="https://ytimg.googleusercontent.com/vi/Lh0x54GC1sw/mqdefault.jpg"
+                                                                                                alt="Incandecent Lamp"
+                                                                                                style="max-width: 100%; height: auto; margin-bottom: 10px;"></a>
+        <p style="color: white;">The Gun Detector - Smarter Every Day 225</p>
+    </div>
+
+    <h2 style="color: white;">Low Level: <b><a href="https://www.youtube.com/@LowLevelTV" style="color: #b183ff; text-decoration: underline;" target="_blank">Canal</a></b></h2>
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <a href="https://youtu.be/-vpGswuYVg8?si=Jf5n5DL3lMVa2XKM" target="_blank"><img src="https://ytimg.googleusercontent.com/vi/-vpGswuYVg8/mqdefault.jpg"
+                                                                                        alt="Incandecent Lamp"
+                                                                                        style="max-width: 100%; height: auto; margin-bottom: 10px;"></a>
+        <p style="color: white;">this is what happens when you let the intern code</p>
+    </div>
+
+    <h2 style="color: white;">Bro Code: <b><a href="https://www.youtube.com/@BroCodez" style="color: #b183ff; text-decoration: underline;" target="_blank">Canal</a></b></h2>
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <a href="https://youtu.be/HGTJBPNC-Gw?si=UU5Wk9iwn_Tvg17Z" target="_blank"><img src="https://ytimg.googleusercontent.com/vi/HGTJBPNC-Gw/mqdefault.jpg"
+                                                                                        alt="Incandecent Lamp"
+                                                                                        style="max-width: 100%; height: auto; margin-bottom: 10px;"></a>
+        <p style="color: white;">HTML & CSS Full Course for free 🌎</p>
+    </div>
+
+    <h2 style="text-align: center; color: white;">Mis Cosas</h2>
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <a href="https://youtu.be/u-w-u2XZXdk?si=m42Dkv8qDBa1zB69" target="_blank"><img src="img/preview1.jpg" width="320"
+                                                                                        alt="Incandecent Lamp"
+                                                                                        style="max-width: 100%; height: auto; margin-bottom: 10px;"></a>
+        <p style="color: white;">Este es un video que grabe desde Nvidia Geforce Now en el 2021 jugando Watch Dogs, en ese tiempo no tenia una pantall FHD (1080p) asi que el video se grabo en 720p, el video esta levemente editado en Davinci Resolve, renderizado de tal manera que se vea bien en Youtube. La portada esta hecha en Medibang Paint Pro.</p>
+    </div>
+
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <video width="320" controls>
+            <source src="vid/Won.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+        </video>
+        <p style="color: white;">Video grabado en mi portatil bajo el Emulador Ryujinx jugando Paper Mario TTYD, el video esta siendo insertado desde la carpeta vid/ ya que los navegadores comunes no pueden resolver el protocolo usado por <b><a href="https://lbry.com/" style="color: #b183ff; text-decoration: underline;" target="_blank">LBRY://</a></b> y por ende no puede ser insertado atravez de internet, este video fue editado en Davinci Resolve para quitar algunos de mis intentos contra Prince Mush siendo este el primero en el que le gane.</p>
+    </div>
+
+    <h2 style="text-align: center; color: white;">Mis Cosas</h2>
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <a href="https://youtu.be/XWf1DVMrZXM?si=IymcYS0G4J3EKkO9" target="_blank"><img src="img/hqdefault.jpg" width="320"
+                                                                                        alt="Incandecent Lamp"
+                                                                                        style="max-width: 100%; height: auto; margin-bottom: 10px;"></a>
+        <p style="color: white;">Este es un video grabado el 1ro de Diciembre de mi jugando Friends VS Friends para usar algunos clips mientras suena una cancion extendida por Suno IA, se usan 30 segundos de la cancion <b><a href="https://www.youtube.com/watch?v=PWolqKjp1FA" style="color: #b183ff; text-decoration: underline;" target="_blank">A Band Apart (Frank Spicer) de Tom Salta</a></b> creada para el juego Deathloop de Arkane Studios. aqui los 30 segundos de la cancion original:</p>
+
+        <audio controls>
+            <source src="sng/A%20Band%20Apart%20Frank_Spicer.wav" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+        </audio>
+    </div>
+
+</main>
+</body>
+</html>
